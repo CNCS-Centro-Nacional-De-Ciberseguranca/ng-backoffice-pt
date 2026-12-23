@@ -1,7 +1,8 @@
 <div layout="row" layout-align="center center" class="md-main-content bo-auth-page" ng-controller="BackofficeLoginCtrl" flex>
     <div layout="column" flex class="md-whiteframe-12dp bo-auth-panel" ng-if="!pwForgotMode">
-        <div layout-align="center center" layout="row" class="md-padding">
-            <img src="img/img/CNCS_cores.svg" class="client-brand-logo">
+        <div layout-align="center center" layout="row" class="md-padding" style="background-color: #A1C7CF; padding: 15px 20px; gap:20px;">
+            <img src="img/img/CNCS_cores.svg" alt="CNCS" style="display:block; max-width: 250px; height: auto; object-fit:contain;">
+            <img src="img/NC3_Logo_MONARC_negativo.svg" alt="NC3 MONARC" style="display:block; max-width:250px;height: auto;object-fit:contain;">
         </div>
 
         <form layout="column" class="md-padding" ng-submit="login()">
@@ -51,8 +52,9 @@
     </div>
 
     <div layout="column" flex class="md-whiteframe-12dp bo-auth-panel" ng-if="pwForgotMode">
-        <div layout-align="center center" layout="row" class="md-padding">
-            <img src="img/img/CNCS_cores.svg" class="client-brand-logo">
+        <div layout-align="center center" layout="row" class="md-padding" style="background-color: #A1C7CF; padding: 15px 20px; gap:20px;">
+            <img src="img/img/CNCS_cores.svg" alt="CNCS" style="display:block; max-width: 250px; height: auto; object-fit:contain;">
+            <img src="img/NC3_Logo_MONARC_negativo.svg" alt="NC3 MONARC" style="display:block; max-width:250px;height: auto;object-fit:contain;">
         </div>
 
         <form layout="column" class="md-padding" ng-submit="passwordForgottenImpl()">
